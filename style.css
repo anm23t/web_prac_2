@@ -1,0 +1,91 @@
+body {
+    padding: 0 5.3%;
+    background: #fff;
+    color: #000;
+    font: 0.9vw "Times New Roman", serif;
+    text-align: center;
+}
+
+.head {
+    background: #4da3e8;
+    color: #fff;
+    font-weight: bold;
+    padding: 0.9em 1.3em;
+    margin: 0 -5.3vw;
+    text-align: left;
+}
+
+.nav a, .side a, img, .col, .side, .main, .card div {
+    display: inline-block;
+    vertical-align: top;
+}
+
+.nav a {
+    margin: 0.3em 0.2em 0.9em;
+    padding: 0.55em 1.1em;
+    color: #000;
+}
+
+.nav a:first-child, .side a {
+    background: #1976d2;
+    color: #fff;
+    border: 0.3em solid #1976d2;
+    border-radius: 0.5em;
+}
+
+.col {
+    width: 33.05%;
+    margin-bottom: 1.6em;
+}
+
+img {
+    width: 100%;
+    margin-bottom: 0.5%;
+}
+
+.side {
+    width: 19.5%;
+    font-size: 85%;
+}
+
+.main {
+    width: 78.2%;
+    margin-left: 2%;
+}
+
+.side img {
+    width: 48%;
+}
+
+.main img {
+    width: 25%;
+}
+
+.card {
+    padding: 0.6em;
+    border: 1px solid #fff;
+    margin-bottom: 1em;
+    text-align-last: justify;
+}
+
+.side .card:nth-child(even), .big {
+    border-color: #000;
+}
+
+.card div {
+    width: 45%;
+    text-align: justify;
+    text-align-last: auto;
+}
+
+.main .card div {
+    width: 72.5%;
+}
+
+.card h3, .card p {
+    margin: 0.4em 0;
+}
+
+.card:nth-child(odd) h3, .side .card:nth-child(odd) p:last-child, .big p:last-child {
+    text-align: right;
+}
